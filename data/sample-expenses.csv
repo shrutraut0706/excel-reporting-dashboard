@@ -1,0 +1,6 @@
+Date,ExpenseType,Amount,Department,Description,Approved
+2026-03-30,Travel,₹2500,Operations,Client visit - Pune
+2026-03-29,Office Supplies,₹1200,Admin,Stationery purchase
+2026-03-28,Training,₹5000,IT,Employee development course
+2026-03-27,Maintenance,₹3500,Operations,Equipment maintenance
+2026-03-26,Utilities,₹1800,Admin,Monthly utilities bill

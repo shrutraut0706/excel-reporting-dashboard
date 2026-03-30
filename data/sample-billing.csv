@@ -1,0 +1,6 @@
+InvoiceNo,Date,Customer,Amount,Status,Category
+INV001,2026-03-30,ABC Corp,₹50000,Paid,Sales
+INV002,2026-03-29,XYZ Ltd,₹35000,Pending,Sales
+INV003,2026-03-28,Tech Inc,₹75000,Paid,Sales
+INV004,2026-03-27,Global Services,₹45000,Partial,Services
+INV005,2026-03-26,Local Business,₹25000,Paid,Sales
